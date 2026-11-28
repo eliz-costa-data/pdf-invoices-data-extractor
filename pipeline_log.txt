@@ -1,0 +1,4 @@
+2026-11-28 08:05:25 : PDF Invoices Data Extractor pipeline started.
+2026-11-28 08:05:26 : Extraction complete: 5 PDF invoices parsed.
+2026-11-28 08:05:26 : Transformation & mathematical total validation complete.
+2026-11-28 08:05:26 : Consolidated invoice report saved to Excel and Parquet.
